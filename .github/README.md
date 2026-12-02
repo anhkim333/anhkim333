@@ -1,5 +1,5 @@
 <!-- ===================== HEADER ===================== -->
-<h1 align="center">Hi 👋, I'm Anh Kim</h1>
+<h1 align="center">Hi there👋, I'm Anh Kim</h1>
 
 <h3 align="center">
   Future Software Engineer · Learning programming, one project at a time
