@@ -1,11 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 580" width="910" height="580" role="img" aria-label="Anh Kim, Fullstack Software Engineer in the making">
-<style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 580" width="910" height="580" role="img" aria-label="Anh Kim, Fullstack Software Engineer in the making" xmlns:c2pa="http://c2pa.org/manifest">
+  <!-- ===== Kiểu chữ và hiệu ứng ===== -->
+  <style>
 text{font-family:'Segoe UI',Arial,sans-serif}
 .card{animation:pop .6s cubic-bezier(.3,1.5,.6,1) both}
-.spin{transform-origin:745px 110px;animation:spin 12s linear infinite}
+.spin{transform-origin:745px 110px;animation:spin 30s linear infinite}
 .blink{animation:blink 1s steps(2) infinite}
+.wave{animation:sway 9s ease-in-out infinite alternate}
+@keyframes sway{to{transform:translateX(50px)}}
 @keyframes pop{from{opacity:0;transform:translateY(24px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><g class="card" style="animation-delay:0s"><rect x="16" y="16" width="570" height="210" rx="16" fill="#141414"/><rect x="10" y="10" width="570" height="210" rx="16" fill="#ffd93d" stroke="#141414" stroke-width="3"/><text x="40" y="62" font-size="16" font-weight="700" fill="#141414" text-anchor="start">HELLO, I AM</text><text x="38" y="130" font-size="68" font-weight="900" fill="#141414" text-anchor="start">ANH KIM</text><text x="40" y="172" font-size="24" font-weight="700" fill="#141414" text-anchor="start">Fullstack Software Engineer</text><text x="40" y="200" font-size="16" font-weight="500" fill="#141414" text-anchor="start">(in the making)</text></g><g class="card" style="animation-delay:0.15s"><rect x="606" y="16" width="290" height="210" rx="16" fill="#141414"/><rect x="600" y="10" width="290" height="210" rx="16" fill="#ff8fab" stroke="#141414" stroke-width="3"/><g class="spin"><path d="M745 45 L760 92 L808 92 L770 121 L784 168 L745 140 L706 168 L720 121 L682 92 L730 92Z" fill="#fff" stroke="#141414" stroke-width="3"/></g><text x="745" y="202" font-size="16" font-weight="700" fill="#141414" text-anchor="middle">one project at a time</text></g><g class="card" style="animation-delay:0.3s"><rect x="16" y="246" width="430" height="150" rx="16" fill="#141414"/><rect x="10" y="240" width="430" height="150" rx="16" fill="#8ecaff" stroke="#141414" stroke-width="3"/><text x="36" y="278" font-size="20" font-weight="900" fill="#141414" text-anchor="start">FRONTEND</text><rect x="36" y="305" width="62" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="67.0" y="326" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">HTML</text><rect x="108" y="305" width="53" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="134.5" y="326" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">CSS</text><rect x="171" y="305" width="116" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="229.0" y="326" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">JavaScript</text></g><g class="card" style="animation-delay:0.45s"><rect x="466" y="246" width="430" height="150" rx="16" fill="#141414"/><rect x="460" y="240" width="430" height="150" rx="16" fill="#b8f2a1" stroke="#141414" stroke-width="3"/><text x="486" y="278" font-size="20" font-weight="900" fill="#141414" text-anchor="start">BACKEND</text><rect x="486" y="305" width="62" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="517.0" y="326" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">Java</text><rect x="558" y="305" width="80" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="598.0" y="326" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">Python</text><rect x="648" y="305" width="53" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="674.5" y="326" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">C++</text><rect x="711" y="305" width="89" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="755.5" y="326" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">FastAPI</text></g><g class="card" style="animation-delay:0.6s"><rect x="16" y="416" width="570" height="150" rx="16" fill="#141414"/><rect x="10" y="410" width="570" height="150" rx="16" fill="#cdb4ff" stroke="#141414" stroke-width="3"/><text x="36" y="448" font-size="20" font-weight="900" fill="#141414" text-anchor="start">DATA &amp; TOOLS</text><rect x="36" y="468" width="71" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="71.5" y="489" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">MySQL</text><rect x="117" y="468" width="116" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="175.0" y="489" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">PostgreSQL</text><rect x="243" y="468" width="116" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="301.0" y="489" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">SQL Server</text><rect x="36" y="512" width="80" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="76.0" y="533" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">Docker</text><rect x="126" y="512" width="53" height="32" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/><text x="152.5" y="533" font-size="14" font-weight="700" fill="#141414" text-anchor="middle">Git</text></g><g class="card" style="animation-delay:0.75s"><rect x="606" y="416" width="290" height="150" rx="16" fill="#141414"/><rect x="600" y="410" width="290" height="150" rx="16" fill="#fff" stroke="#141414" stroke-width="3"/><text x="628" y="448" font-size="20" font-weight="900" fill="#141414" text-anchor="start">NOW</text><text x="628" y="484" font-size="18" font-weight="600" fill="#141414" text-anchor="start">Building things,</text><text x="628" y="512" font-size="18" font-weight="600" fill="#141414" text-anchor="start">breaking them,</text><text x="628" y="540" font-size="18" font-weight="600" fill="#141414" text-anchor="start">learning why.</text><rect class="blink" x="752" y="525" width="10" height="18" fill="#141414"/></g></svg>
+</style>
+
+  <!-- ===== Ô 1: Tên và chức danh ===== -->
+  <g class="card" style="animation-delay:0s">
+    <clipPath id="c1010">
+      <rect x="10" y="10" width="570" height="210" rx="22"/>
+    </clipPath>
+    <g clip-path="url(#c1010)">
+      <rect x="10" y="10" width="570" height="210" fill="#f3e3c3"/>
+      <path class="wave" style="animation-delay:-5.5s" d="M-50 176 q142.5 -22 285.0 0 t285.0 0 t285.0 0 V220 H-50Z" fill="#fff" opacity="0.28"/>
+      <path class="wave" style="animation-delay:-3.0s" d="M-50 196 q142.5 -22 285.0 0 t285.0 0 t285.0 0 V220 H-50Z" fill="#fff" opacity="0.38"/>
+    </g>
+    <text x="40" y="62" font-size="16" font-weight="700" fill="#2f3e46" text-anchor="start">HELLO, I AM</text>
+    <text x="38" y="130" font-size="68" font-weight="900" fill="#2f3e46" text-anchor="start">ANH KIM</text>
+    <text x="40" y="172" font-size="24" font-weight="700" fill="#2f3e46" text-anchor="start">Fullstack Software Engineer</text>
+    <text x="40" y="200" font-size="16" font-weight="500" fill="#2f3e46" text-anchor="start">(in the making)</text>
+  </g>
+
+  <!-- ===== Ô 2: Ngôi sao và khẩu hiệu ===== -->
+  <g class="card" style="animation-delay:0.15s">
+    <clipPath id="c60010">
+      <rect x="600" y="10" width="290" height="210" rx="22"/>
+    </clipPath>
+    <g clip-path="url(#c60010)">
+      <rect x="600" y="10" width="290" height="210" fill="#efcfc4"/>
+      <path class="wave" style="animation-delay:-5.5s" d="M540 176 q72.5 -22 145.0 0 t145.0 0 t145.0 0 V220 H540Z" fill="#fff" opacity="0.28"/>
+      <path class="wave" style="animation-delay:-3.0s" d="M540 196 q72.5 -22 145.0 0 t145.0 0 t145.0 0 V220 H540Z" fill="#fff" opacity="0.38"/>
+    </g>
+    <g class="spin">
+      <path d="M745 45 L760 92 L808 92 L770 121 L784 168 L745 140 L706 168 L720 121 L682 92 L730 92Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="10" stroke-linejoin="round"/>
+    </g>
+    <text x="745" y="202" font-size="16" font-weight="700" fill="#2f3e46" text-anchor="middle">slow is still forward</text>
+  </g>
+
+  <!-- ===== Ô 3: Frontend ===== -->
+  <g class="card" style="animation-delay:0.3s">
+    <clipPath id="c10240">
+      <rect x="10" y="240" width="430" height="150" rx="22"/>
+    </clipPath>
+    <g clip-path="url(#c10240)">
+      <rect x="10" y="240" width="430" height="150" fill="#c5dbe4"/>
+      <path class="wave" style="animation-delay:-5.5s" d="M-50 346 q107.5 -22 215.0 0 t215.0 0 t215.0 0 V390 H-50Z" fill="#fff" opacity="0.28"/>
+      <path class="wave" style="animation-delay:-3.0s" d="M-50 366 q107.5 -22 215.0 0 t215.0 0 t215.0 0 V390 H-50Z" fill="#fff" opacity="0.38"/>
+    </g>
+    <text x="36" y="278" font-size="20" font-weight="900" fill="#2f3e46" text-anchor="start">FRONTEND</text>
+    <rect x="36" y="305" width="62" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="67.0" y="326" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">HTML</text>
+    <rect x="108" y="305" width="53" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="134.5" y="326" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">CSS</text>
+    <rect x="171" y="305" width="116" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="229.0" y="326" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">JavaScript</text>
+  </g>
+
+  <!-- ===== Ô 4: Backend ===== -->
+  <g class="card" style="animation-delay:0.45s">
+    <clipPath id="c460240">
+      <rect x="460" y="240" width="430" height="150" rx="22"/>
+    </clipPath>
+    <g clip-path="url(#c460240)">
+      <rect x="460" y="240" width="430" height="150" fill="#c8d9c3"/>
+      <path class="wave" style="animation-delay:-5.5s" d="M400 346 q107.5 -22 215.0 0 t215.0 0 t215.0 0 V390 H400Z" fill="#fff" opacity="0.28"/>
+      <path class="wave" style="animation-delay:-3.0s" d="M400 366 q107.5 -22 215.0 0 t215.0 0 t215.0 0 V390 H400Z" fill="#fff" opacity="0.38"/>
+    </g>
+    <text x="486" y="278" font-size="20" font-weight="900" fill="#2f3e46" text-anchor="start">BACKEND</text>
+    <rect x="486" y="305" width="62" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="517.0" y="326" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">Java</text>
+    <rect x="558" y="305" width="80" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="598.0" y="326" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">Python</text>
+    <rect x="648" y="305" width="53" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="674.5" y="326" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">C++</text>
+    <rect x="711" y="305" width="89" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="755.5" y="326" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">FastAPI</text>
+  </g>
+
+  <!-- ===== Ô 5: Data & Tools ===== -->
+  <g class="card" style="animation-delay:0.6s">
+    <clipPath id="c10410">
+      <rect x="10" y="410" width="570" height="150" rx="22"/>
+    </clipPath>
+    <g clip-path="url(#c10410)">
+      <rect x="10" y="410" width="570" height="150" fill="#d6d0e4"/>
+      <path class="wave" style="animation-delay:-5.5s" d="M-50 516 q142.5 -22 285.0 0 t285.0 0 t285.0 0 V560 H-50Z" fill="#fff" opacity="0.28"/>
+      <path class="wave" style="animation-delay:-3.0s" d="M-50 536 q142.5 -22 285.0 0 t285.0 0 t285.0 0 V560 H-50Z" fill="#fff" opacity="0.38"/>
+    </g>
+    <text x="36" y="448" font-size="20" font-weight="900" fill="#2f3e46" text-anchor="start">DATA &amp; TOOLS</text>
+    <rect x="36" y="468" width="71" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="71.5" y="489" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">MySQL</text>
+    <rect x="117" y="468" width="116" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="175.0" y="489" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">PostgreSQL</text>
+    <rect x="243" y="468" width="116" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="301.0" y="489" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">SQL Server</text>
+    <rect x="36" y="512" width="80" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="76.0" y="533" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">Docker</text>
+    <rect x="126" y="512" width="53" height="32" rx="16" fill="#fff" stroke="#ffffff" stroke-width="1"/>
+    <text x="152.5" y="533" font-size="14" font-weight="700" fill="#2f3e46" text-anchor="middle">Git</text>
+  </g>
+
+  <!-- ===== Ô 6: Now ===== -->
+  <g class="card" style="animation-delay:0.75s">
+    <clipPath id="c600410">
+      <rect x="600" y="410" width="290" height="150" rx="22"/>
+    </clipPath>
+    <g clip-path="url(#c600410)">
+      <rect x="600" y="410" width="290" height="150" fill="#e6e2d6"/>
+      <path class="wave" style="animation-delay:-5.5s" d="M540 516 q72.5 -22 145.0 0 t145.0 0 t145.0 0 V560 H540Z" fill="#fff" opacity="0.28"/>
+      <path class="wave" style="animation-delay:-3.0s" d="M540 536 q72.5 -22 145.0 0 t145.0 0 t145.0 0 V560 H540Z" fill="#fff" opacity="0.38"/>
+    </g>
+    <text x="628" y="448" font-size="20" font-weight="900" fill="#2f3e46" text-anchor="start">NOW</text>
+    <text x="628" y="484" font-size="18" font-weight="600" fill="#2f3e46" text-anchor="start">Building things,</text>
+    <text x="628" y="512" font-size="18" font-weight="600" fill="#2f3e46" text-anchor="start">breaking them,</text>
+    <text x="628" y="540" font-size="18" font-weight="600" fill="#2f3e46" text-anchor="start">learning why.</text>
+    <rect class="blink" x="752" y="525" width="10" height="18" fill="#2f3e46"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMDIwYTNhNy1hM2JmLTQ1N2MtYjBlOC05YmY1YjEyOTIxM2YAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEM2LkzpGpaRgpRVeb9nKEsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjYTUzMmI1NC1iMzE1LTQyNWEtYTFmMC05ODA3ZGVjMDEwZmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNojMVEh+VhEwCVbZr20Jo+DQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggy4q9esIuKYghPll2DPqY5L2SBLEVuK9sKbwqMixnTrykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKWeRMERV80lfPimIhn0k5wAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJ+N99zThnLr4CYwdcPVAMl1QLjDE2/4+TfIMnDFVAAUZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSIEZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmEwMjBhM2E3LWEzYmYtNDU3Yy1iMGU4LTliZjViMTI5MjEzZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY0ZThjODk3LWZlM2YtNDQxNS04YjFkLTQ5MzU0ZDYxN2UzOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDLir16wi4piCE+WXYM+pjkvZIEsRW4r2wpvCoyLGdOvKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBFYeDIgpodF3/X95S5hCaqrj8difEPggPmkkNVR8fEWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggSX13cdKYS5zdG+Wq20ahriFnA1yvcE2ZatL1e9K2Tcd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMA5cDHFUoDeUww+zZnkkLEGxCT9dHSqyH4oDZS7WwJW1IhI630ypwEFA4FBO5tB9Vz+pP3EQ7hRNWGX3LkY890=</c2pa:manifest></metadata></svg>
