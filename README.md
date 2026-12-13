@@ -3,14 +3,14 @@
 <h1>Anh Kim</h1>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1400&color=79C0FF&center=true&vCenter=true&width=600&height=36&lines=Welcome+to+my+space.;Where+I+build+things%2C+break+them%2C+and+learn+why.;Feel+free+to+look+around."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=1400&color=79C0FF&center=true&vCenter=true&width=600&height=44&lines=Welcome+to+my+space;Where+I+build+things%2C+break+them%2C+and+learn+why;Feel+free+to+look+around"
   alt="Typing SVG"
 />
 </div>
 
 ---
 
-### `Who am I `
+## `Who am I `
 ```text
 const anhKim = {
   from: "Vietnam",
@@ -21,7 +21,7 @@ const anhKim = {
 ```
 ---
 
-### `tree stack/`
+## `tree stack/`
 
 ```text
 stack/
@@ -38,7 +38,7 @@ stack/
 
 ---
 
-### `open_for.txt`
+## `open_for.txt`
 
 - **Collaboration** on backend services, database design, or applied AI tools
 - **Code & architecture talks** — clean code, API design, and debugging war stories
@@ -57,7 +57,7 @@ stack/
 ```"
 ```
 
-<img src="./assets/home_chill.gif" alt="home chill" width="40%" /> <img src="./assets/japan_chill.gif" alt="japan chill" width="47.5%" />
+<img src="./assets/Black_cat.gif" alt="black cat" width="500" />
 
 <br /><br />
 <sub>
