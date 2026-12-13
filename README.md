@@ -3,7 +3,7 @@
 <h1>Anh Kim</h1>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=1400&color=79C0FF&center=true&vCenter=true&width=600&height=44&lines=Welcome+to+my+space;Where+I+build+things%2C+break+them%2C+and+learn+why;Feel+free+to+look+around"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=1400&color=79C0FF&center=true&vCenter=true&width=600&height=44&lines=Welcome+to+my+space;Where+small+ideas+grow;Feel+free+to+look+around"
   alt="Typing SVG"
 />
 </div>
